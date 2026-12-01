@@ -1,55 +1,94 @@
-# Hi there! <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px">
+<h1 align="center">Muhammad Tahir</h1>
+<p align="center"><b>Python AI Engineer · Forward Deployed Engineer</b><br/>AI Agents · Data Pipelines · SaaS Backends</p>
+
 <p align="center">
-<a href="https://twitter.com/tahirs95" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="tahirs95" height="30" width="30" /></a>&nbsp;
-<a href="https://www.facebook.com/tahirs95" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="tahirs95" height="30" width="30" /></a>&nbsp;
-<a href="https://linkedin.com/in/tahirs95" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="tahirs95" height="30" width="30" /></a>&nbsp;
-
-![](https://camo.githubusercontent.com/992babdffd8c74a1502de375fbdf7e4d54773242/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f53576f536b4e36447854737a71494b4571762f67697068792e676966)
-
-### <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="45px"> About Me:
-- 🏦 I'm a Software Development Engineer working for a Med-Tech startup in UK. 
-      <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-- 💻 I use daily **.Python**, **.py**, **.js**, **.sql**
-- 💬 Talk to me about cricket, python (both of these are not any kind of insect or animals), silicon valley & startups
-- 👯 We can connect to play some games of Chess ♟
-- ⚡ Fun fact: Je connais un peu le français
-
-<p align="center"> 
-      <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" width="55" height="55"/>
-      <img src="https://www.vectorlogo.zone/logos/djangoproject/djangoproject-ar21.svg" alt="spring" width="55" height="55"/>
-      <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="Nodejs" width="55" height="55"/>
-      <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="GIT" width="55" height="55"/> 
-      <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="55" height="55"/>
-      <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="eastic" width="55" height="55"/>
-      <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="55" height="55"/>
-      <img src="https://www.vectorlogo.zone/logos/docker/docker-official.svg" alt="docker" width="60" height="50"/>
-      <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" alt="mysql" width="45" height="55"/>
-      <img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg" alt="mongodb" width="45" height="55"/>
+  <a href="https://linkedin.com/in/tahirs95"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:m.tahircis95@gmail.com"><img src="https://img.shields.io/badge/Email-m.tahircis95%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Pakistan-Remote-555?style=flat" alt="Location"/>
 </p>
 
 ---
-### <img src='https://media1.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif?cid=ecf05e47x2g034i9pzwtzzsd3xgg2w9nr94t4tflbbgo3008&rid=giphy.gif' width='25px'> My Github Stats:
-![Tahirs's github stats](https://github-readme-stats.vercel.app/api?username=tahirs95&show_icons=true&title_color=ffc857&icon_color=8ac926&text_color=daf7dc&bg_color=151515&hide=issues&count_private=true&include_all_commits=true)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tahirs95&layout=compact&text_color=daf7dc&bg_color=151515&hide=css,html,php)](https://github.com/tahirs95/github-readme-stats)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tahirs95&theme=dark)](https://git.io/streak-stats)
 
-<!--START_SECTION:waka-->
+### About
 
-<!--END_SECTION:waka-->
+Python AI Engineer and Data Engineer at Google with 7+ years building AI agents, data pipelines and backend systems that run reliably in production. I work hands-on with LLM agents (LangGraph, LangChain, Google ADK), BigQuery data warehousing, large-scale web crawling and scalable Python APIs on Google Cloud and AWS, and I'm known for production-safe engineering and clear communication.
 
-⏳ **Year Progress** { █████████████████████▁▁▁▁▁▁▁▁▁ } 72.06 % as on ⏰ 10-June-2022
+I'm also a **Top Rated Plus freelancer on Upwork** with 200+ completed projects.
 
----
+### What I build
 
-### <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/hmm.gif" width="20vw" /> A Famous Fact/Quote:
-<a href="https://github.com/marketplace/actions/quote-readme">
-<!--STARTS_HERE_QUOTE_README-->
-• <i>China has the highest number of internet users in the whole world with over 746 million active users.</i>
-<!--ENDS_HERE_QUOTE_README-->
-</a>
+- **AI agents** — LLM agents and RAG assistants, MCP servers that let teams use their data from Claude, and voice and WhatsApp agents that call leads and book appointments
+- **Data platforms** — ETL/ELT pipelines and BigQuery warehouses with schema design, optimisation and data-quality checks, including data from several source systems reconciled into one
+- **Web crawling** — crawlers that pull structured product data from retailer pages at scale, with AI extraction on top
+- **SaaS backends** — multi-tenant Django and FastAPI backends with third-party integrations, payments and document processing
 
----
+### Skills
 
-### <img align ='center' src='https://media2.giphy.com/media/UQDSBzfyiBKvgFcSTw/giphy.gif?cid=ecf05e47p3cd513axbek3f56ti3jzizq8hincw20jauyyfyw&rid=giphy.gif' width ='29px'> Here's some humor for you:
-<img src="https://readme-jokes.vercel.app/api" alt="Error fetching resource, Refresh again to view Jokes Card" />
+**Forward Deployed Engineering** — client-facing requirements, solution design and production integrations, end to end.
 
+**AI & LLM**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B4FBB?style=flat)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat&logo=google&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+![Gemini (Vertex AI)](https://img.shields.io/badge/Gemini_%28Vertex_AI%29-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-555?style=flat)
+![MCP](https://img.shields.io/badge/MCP-555?style=flat)
+![Vapi](https://img.shields.io/badge/Vapi-5A67D8?style=flat)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white)
+
+**Backend & Web**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
+
+**Data & Crawling**  
+![ETL / ELT](https://img.shields.io/badge/ETL_%2F_ELT-555?style=flat)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat&logo=firebase&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=flat&logo=scrapy&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
+
+**Cloud & DevOps**  
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+### Experience
+
+| Period | Company | Role & highlights |
+|---|---|---|
+| 2022 – present | **Google** (via Monks) | Data Engineer · Forward Deployed Engineer — ETL pipelines and BigQuery warehouse for GALILEO, Google's internal marketing-intelligence tool; AI agents on a universal crawler; Gemini-powered platforms for influencer analytics, creative briefing and marketing compliance |
+| 2025 | **Dubai Basketball** | Data Engineer — club data platform unifying ticketing, gate scans, fan app and academy data; ticket referral platform with fraud checks |
+| 2024 | **GymNation** | AI Engineer — AI sales platform with a voice agent that calls leads and a WhatsApp booking agent, synced to Salesforce |
+| 2022 – 2023 | **OsteoStrong Austin** | Backend & Integrations Engineer — unified member, scheduling and messaging data, plus a secure MCP server for Claude |
+| 2020 – 2022 | **Digital Permit Book** | Backend Engineer — multi-tenant fleet-compliance SaaS with Samsara/Motive integrations and a RAG assistant |
+| 2018 – 2021 | **QuickStart Learning** | Software Engineer — Flask, Django and FastAPI apps on AWS/GCP; Elasticsearch search and ETL for QuickSight |
+
+**Education:** BE, Computer & Information Systems — NED University of Engineering and Technology (CGPA 3.75)
+
+### Let's talk
+
+Happy to chat about AI agents, data platforms or tricky crawling problems. Reach me on [LinkedIn](https://linkedin.com/in/tahirs95) or by [email](mailto:m.tahircis95@gmail.com).
