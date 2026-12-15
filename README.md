@@ -1,9 +1,9 @@
 <h1 align="center">Muhammad Tahir</h1>
-<p align="center"><b>Python AI Engineer · Forward Deployed Engineer</b><br/>AI Agents · Data Pipelines · SaaS Backends</p>
+<p align="center"><b>Python AI Engineer · Data Engineer · Forward Deployed Engineer</b><br/>AI Agents, RAG &amp; MCP · ETL/ELT Pipelines on BigQuery · Web Crawling at Scale · SaaS Backends</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/tahirs95"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:m.tahircis95@gmail.com"><img src="https://img.shields.io/badge/Email-m.tahircis95%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.upwork.com/freelancers/~01f1c6c31590b88098"><img src="https://img.shields.io/badge/Upwork-Top_Rated_Plus-14A800?style=flat&logo=upwork&logoColor=white" alt="Upwork"/></a>
   <img src="https://img.shields.io/badge/Pakistan-Remote-555?style=flat" alt="Location"/>
 </p>
 
@@ -11,9 +11,17 @@
 
 ### About
 
-Python AI Engineer and Data Engineer at Google with 7+ years building AI agents, data pipelines and backend systems that run reliably in production. I work hands-on with LLM agents (LangGraph, LangChain, Google ADK), BigQuery data warehousing, large-scale web crawling and scalable Python APIs on Google Cloud and AWS, and I'm known for production-safe engineering and clear communication.
+Data Engineer at Google (via Monks) with 7+ years building AI agents, data pipelines and backend systems that run reliably in production. I work hands-on with LLM agents (LangGraph, LangChain, Google ADK), BigQuery warehousing, Airflow and dbt, large-scale web crawling and Python APIs on Google Cloud and AWS, and I'm known for production-safe engineering and clear communication.
 
 I'm also a **Top Rated Plus freelancer on Upwork** with 200+ completed projects.
+
+### Featured projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [Web-Scraping-Portfolio](https://github.com/tahirs95/Web-Scraping-Portfolio) | Login automation, SEO audits, review and product scraping | Python, Selenium |
+| [resume_parser](https://github.com/tahirs95/resume_parser) | Named-entity extraction from resumes | Python, spaCy |
+| [wallstreet_bet](https://github.com/tahirs95/wallstreet_bet) | Reddit data pipeline that tracks stock ticker mentions | Python |
 
 ### What I build
 
@@ -80,15 +88,15 @@ I'm also a **Top Rated Plus freelancer on Upwork** with 200+ completed projects.
 
 | Period | Company | Role & highlights |
 |---|---|---|
-| 2022 – present | **Google** (via Monks) | Data Engineer · Forward Deployed Engineer — ETL pipelines and BigQuery warehouse for GALILEO, Google's internal marketing-intelligence tool; AI agents on a universal crawler; Gemini-powered platforms for influencer analytics, creative briefing and marketing compliance |
-| 2025 | **Dubai Basketball** | Data Engineer — club data platform unifying ticketing, gate scans, fan app and academy data; ticket referral platform with fraud checks |
-| 2024 | **GymNation** | AI Engineer — AI sales platform with a voice agent that calls leads and a WhatsApp booking agent, synced to Salesforce |
-| 2022 – 2023 | **OsteoStrong Austin** | Backend & Integrations Engineer — unified member, scheduling and messaging data, plus a secure MCP server for Claude |
-| 2020 – 2022 | **Digital Permit Book** | Backend Engineer — multi-tenant fleet-compliance SaaS with Samsara/Motive integrations and a RAG assistant |
+| 2022 – present | **Google** (via Monks) | Data Engineer · Forward Deployed Engineer — ETL pipelines and a BigQuery warehouse for a marketing-intelligence platform; AI agents on a universal crawler; Gemini-powered platforms for influencer analytics, creative briefing and marketing compliance |
+| 2025 | **Professional sports club, UAE** | Data Engineer — club data platform unifying ticketing, gate scans, fan app and academy data; ticket referral platform with fraud checks |
+| 2024 | **Gym chain, UAE** | AI Engineer — AI sales platform with a voice agent that calls leads and a WhatsApp booking agent, synced to Salesforce |
+| 2022 – 2023 | **Health and strength coaching business, US** | Backend & Integrations Engineer — unified member, scheduling and messaging data, plus a secure MCP server for Claude |
+| 2020 – 2022 | **Fleet-compliance SaaS, US** | Backend Engineer — multi-tenant fleet-compliance SaaS with Samsara/Motive integrations and a RAG assistant |
 | 2018 – 2021 | **QuickStart Learning** | Software Engineer — Flask, Django and FastAPI apps on AWS/GCP; Elasticsearch search and ETL for QuickSight |
 
 **Education:** BE, Computer & Information Systems — NED University of Engineering and Technology (CGPA 3.75)
 
 ### Let's talk
 
-Happy to chat about AI agents, data platforms or tricky crawling problems. Reach me on [LinkedIn](https://linkedin.com/in/tahirs95) or by [email](mailto:m.tahircis95@gmail.com).
+Happy to chat about AI agents, data platforms or tricky crawling problems. Reach me on [LinkedIn](https://linkedin.com/in/tahirs95) or [Upwork](https://www.upwork.com/freelancers/~01f1c6c31590b88098).
