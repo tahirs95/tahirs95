@@ -19,6 +19,7 @@ I'm also a **Top Rated Plus freelancer on Upwork** with 200+ completed projects.
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [mcp-warehouse-server](https://github.com/tahirs95/mcp-warehouse-server) | Read-only MCP server that lets Claude query a warehouse safely: table allow-list, SQL guard, row limits and cost caps | Python, MCP, BigQuery, Postgres |
 | [Web-Scraping-Portfolio](https://github.com/tahirs95/Web-Scraping-Portfolio) | Login automation, SEO audits, review and product scraping | Python, Selenium |
 | [resume_parser](https://github.com/tahirs95/resume_parser) | Named-entity extraction from resumes | Python, spaCy |
 | [wallstreet_bet](https://github.com/tahirs95/wallstreet_bet) | Reddit data pipeline that tracks stock ticker mentions | Python |
